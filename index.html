@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>manduka. 瑜伽垫欣赏 · 黑垫传奇</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#1B1A17">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon-180.png">
+<link rel="manifest" href="manifest.json">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,"PingFang SC","Noto Serif SC",serif;background:#F7F5F0;color:#1B1A17;line-height:2.05;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px 80px}
+.hero{padding:46px 0 14px;text-align:center}
+.mat{width:66px;height:44px;margin:0 auto 14px;background:#1B1A17;border-radius:12px 12px 16px 16px;position:relative;box-shadow:0 4px 10px rgba(27,26,23,.25)}
+.mat::after{content:"";position:absolute;right:-9px;top:8px;bottom:8px;width:9px;border-radius:0 8px 8px 0;background:#33342F}
+.spot{font-size:.6rem;letter-spacing:.38em;color:#8B8578;font-family:Courier New,monospace}
+h1{font-size:2.1rem;font-weight:800;letter-spacing:-.02em;margin:8px 0 0}
+h1 b{color:#B4543F}
+.title{font-family:Georgia,"Noto Serif SC",serif;font-style:italic;font-size:.95rem;color:#55524A;margin-top:4px}
+.sub{font-size:.76rem;color:#8B8578}
+.div{width:54px;height:2px;background:#B4543F;margin:14px auto 0}
+.stats{display:flex;justify-content:center;gap:26px;margin-top:10px}
+.bdit .v{font-size:1.25rem;color:#B4543F;font-weight:800}
+.bdit .k{font-size:.55rem;color:#8B8578;letter-spacing:.18em}
+/* 黑垫传奇 */
+.legend{background:#1B1A17;border-radius:22px;padding:26px 22px;margin-top:16px;color:#F7F5F0;text-align:center}
+.legend .en{font-family:Georgia,serif;font-style:italic;font-size:1.15rem;color:#E8DCC3}
+.legend .zh{font-size:.86rem;color:#C9C4B8;margin-top:6px}
+.legend .badge{display:inline-block;background:#B4543F;color:#FFF;font-size:.6rem;font-weight:800;letter-spacing:.14em;border-radius:99px;padding:4px 13px;margin-top:14px}
+.legend p{font-size:.76rem;color:#A8A294;margin-top:12px;text-align:left}
+/* 系列 */
+.series{display:flex;flex-direction:column;gap:10px}
+.sc{background:#FFF;border:1.5px solid #E8E2D6;border-radius:16px;padding:15px 16px;position:relative}
+.sc h3{font-size:.94rem;font-weight:800}
+.sc h3 small{font-family:Georgia,serif;font-style:italic;font-size:.64rem;color:#8B8578;font-weight:600;margin-left:7px}
+.sc .th{position:absolute;top:13px;right:14px;font-family:Courier New,monospace;font-size:.62rem;font-weight:700;color:#B4543F;border:1.5px solid #B4543F;border-radius:99px;padding:2px 9px}
+.sc p{font-size:.78rem;color:#55524A;margin-top:5px}
+.sc .k{font-size:.6rem;color:#8B8578;margin-top:6px}
+/* 色彩图鉴 */
+.colors{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cl{border-radius:16px;overflow:hidden;border:1.5px solid #E8E2D6;background:#FFF;cursor:pointer;position:relative;transition:.15s}
+.cl:active{transform:scale(.97)}
+.cl .sw{height:64px;position:relative}
+.cl .sw::after{content:"";position:absolute;left:50%;top:50%;width:34px;height:13px;border-radius:7px;background:rgba(255,255,255,.55);transform:translate(-50%,-50%);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.cl .nm{padding:8px 10px 10px}
+.cl h3{font-size:.8rem;font-weight:800;font-family:Georgia,serif}
+.cl p{font-size:.62rem;color:#8B8578}
+.cl .own{position:absolute;top:6px;right:6px;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.85);font-size:.7rem;display:flex;align-items:center;justify-content:center;color:#B4543F;font-weight:900}
+/* 双态收藏 */
+.wish{margin-top:6px;display:flex;flex-direction:column;gap:9px}
+.wc{background:#FFF;border:1.5px solid #E8E2D6;border-radius:15px;padding:12px 14px;display:flex;gap:11px;align-items:center}
+.wc .tt{flex:1}
+.wc h3{font-size:.85rem;font-weight:800}
+.wc p{font-size:.68rem;color:#8B8578}
+.wb{border:none;border-radius:99px;font-size:.66rem;font-weight:800;padding:8px 14px;font-family:inherit;cursor:pointer;background:#F7F5F0;color:#8B8578;border:1.5px solid #E8E2D6}
+.wb.own{background:#1B1A17;color:#F7F5F0;border-color:#1B1A17}
+.wb.want{background:#B4543F;color:#FFF;border-color:#B4543F}
+/* 养垫日志 */
+.diary{background:#FFF;border:1.5px solid #E8E2D6;border-radius:18px;padding:16px;margin-top:14px}
+.diary h3{font-size:.9rem;font-weight:800}
+.diary .lead{font-size:.72rem;color:#8B8578;margin:4px 0 10px}
+.diary input,.diary textarea{width:100%;font-family:inherit;font-size:16px;border:1.5px solid #E8E2D6;border-radius:10px;padding:9px 12px;margin-bottom:9px;background:#F7F5F0;outline:none}
+.diary textarea{min-height:44px;resize:none}
+.diary input:focus,.diary textarea:focus{border-color:#B4543F}
+.diary .saveb{width:100%;border:none;background:#1B1A17;color:#F7F5F0;font-family:inherit;font-size:.8rem;font-weight:800;border-radius:99px;padding:12px;cursor:pointer}
+.dd{border-left:3px solid #B4543F;padding:4px 0 4px 10px;margin-top:8px}
+.dd h4{font-size:.78rem;font-weight:800;color:#B4543F}
+.dd p{font-size:.72rem;color:#55524A}
+/* 口碑 */
+.qs{display:flex;flex-direction:column;gap:11px}
+.qc{border-left:3px solid #1B1A17;background:#FFF;border-radius:0 15px 15px 0;padding:13px 15px}
+.qc .q{font-size:.9rem;font-weight:700;line-height:2.0}
+.qc .s{font-size:.62rem;color:#8B8578;margin-top:5px;font-family:Courier New,monospace}
+#stamp{display:none;text-align:center;margin-top:28px;padding:28px 20px;background:#1B1A17;border-radius:20px;color:#F7F5F0}
+#stamp .g1{font-size:.6rem;color:#8B8578;font-family:Courier New,monospace;letter-spacing:.3em}
+#stamp p{font-size:1.15rem;font-weight:800;color:#E8DCC3;margin:10px 0 4px}
+#stamp .g2{font-size:.72rem;color:#A8A294}
+.foot{text-align:center;padding:24px 0 0;border-top:1.5px solid #E8E2D6;margin-top:30px}
+.foot p{font-size:.56rem;color:#8B8578;line-height:2.2}
+#toast{position:fixed;left:50%;bottom:70px;transform:translateX(-50%) translateY(12px);background:#1B1A17;color:#F7F5F0;font-size:.74rem;font-weight:700;padding:9px 18px;border-radius:99px;opacity:0;transition:.3s;pointer-events:none;z-index:99}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <header class="hero">
+  <div class="mat"></div>
+  <div class="spot">YOGA MAT GALLERY · 垫子鉴赏</div>
+  <h1>manduka<b>.</b> 瑜伽垫欣赏</h1>
+  <div class="title">The mat legends · Broken in, not broken down</div>
+  <div class="sub">黑垫传奇 × 六大系列 × 十二色图鉴 × 养垫文化</div>
+  <div class="div"></div>
+  <div class="stats">
+   <div class="bdit"><div class="v" id="c1">0</div><div class="k">收藏色</div></div>
+   <div class="bdit"><div class="v" id="c2">0</div><div class="k">拥有/想要</div></div>
+   <div class="bdit"><div class="v" id="c3">0</div><div class="k">养垫日志</div></div>
+  </div>
+ </header>
+
+ <h2 class="sec" style="font-size:1.02rem;font-weight:800;margin:26px 0 6px">The Legend · 黑垫传奇</h2>
+ <div class="legend">
+  <div class="en">“Broken in, not broken down.”</div>
+  <div class="zh">养出来的垫，而不是用坏的垫。</div>
+  <span class="badge">LIFETIME GUARANTEE · 终身保修</span>
+  <p>The PRO® 黑垫 1997 年问世：高密度闭孔材质，不塌、不裂、不卷边。它最反常识的地方在于——新垫是滑的，旧垫才是好垫。汗与年月把垫面磨出属于你的抓地感，用得越久越「顺脚」。所以瑜伽圈里流传：这是你买的最后一张垫子。</p>
+ </div>
+
+ <h2 class="sec" style="font-size:1.02rem;font-weight:800;margin:26px 0 6px">The Series · 六大系列</h2>
+ <div class="series" id="series"></div>
+
+ <h2 class="sec" style="font-size:1.02rem;font-weight:800;margin:26px 0 6px">The Colors · 十二色图鉴</h2>
+ <div style="font-size:.72rem;color:#8B8578;margin-bottom:10px">点右上角圆圈收藏。色块为近似色展示，色名来自官方系列。</div>
+ <div class="colors" id="colors"></div>
+
+ <h2 class="sec" style="font-size:1.02rem;font-weight:800;margin:26px 0 6px">Wishlist · 拥有 与 想要</h2>
+ <div class="wish" id="wish"></div>
+
+ <h2 class="sec" style="font-size:1.02rem;font-weight:800;margin:26px 0 6px">养垫日志 · Broken In</h2>
+ <div class="diary">
+  <h3>🧘 我的黑垫养成记</h3>
+  <div class="lead">新垫是滑的，旧垫才是好垫。记录你的垫子走到哪一步了——从「第一天」到「养熟了」。</div>
+  <input id="dyWhat" placeholder="我的垫子（如：PRO 6mm · Black，用了第 2 年）">
+  <textarea id="dyNote" placeholder="它现在的样子：哪里磨亮了 / 今天下犬第一次不打滑……"></textarea>
+  <button class="saveb" onclick="saveDiary()">写进养垫日志</button>
+  <div id="dyList"></div>
+ </div>
+
+ <h2 class="sec" style="font-size:1.02rem;font-weight:800;margin:26px 0 6px">口碑与哲学</h2>
+ <div class="qs" id="qs"></div>
+
+ <div id="stamp"><div class="g1">BROKEN IN · 垫子鉴赏家</div><p>十二色全收藏</p><div class="g2">每一块颜色都是一张垫子的一生。<br>愿你找到那张「最后的垫子」。</div></div>
+
+ <div class="foot">
+  <p>manduka. 瑜伽垫欣赏 · 非官方粉丝鉴赏站 · 色块为近似色展示<br>系列与色名来自公开资料 · 价格与购买以官方渠道为准 · 数据保存在本机</p>
+ </div>
+</div>
+<div id="toast"></div>
+<script src="data.js"></script>
+<script>
+var KEY='manduka_v1';
+var D={};
+try{D=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+if(!D.own)D.own=[];if(!D.want)D.want=[];if(!D.diary)D.diary=[];
+function $(i){return document.getElementById(i)}
+function save(){localStorage.setItem(KEY,JSON.stringify(D))}
+function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1700)}
+function counts(){
+ $('c1').textContent=D.own.length;
+ $('c2').textContent=D.own.length+D.want.length;
+ $('c3').textContent=D.diary.length;
+ $('stamp').style.display=D.own.length>=COLORS.length?'block':'none';
+}
+$('series').innerHTML=SERIES.map(function(s){
+ return '<div class="sc"><span class="th">'+s.t+'</span><h3>'+s.n+'<small>'+s.en+'</small></h3><p>'+s.x+'</p><div class="k">'+s.m+' · '+s.k+'</div></div>';
+}).join('');
+function renderColors(){
+ $('colors').innerHTML=COLORS.map(function(c,i){
+  var own=D.own.indexOf(i)>=0;
+  return '<div class="cl"><div class="sw" style="background:'+c.h+'"></div><div class="nm"><h3>'+c.n+'</h3><p>'+c.zh+'</p></div><button class="own">'+(own?'★':'☆')+'</button></div>';
+ }).join('');
+ document.querySelectorAll('.cl').forEach(function(el,i){
+  el.querySelector('.own').onclick=function(e){
+   e.stopPropagation();
+   var ix=D.own.indexOf(i);
+   if(ix>=0){D.own.splice(ix,1);toast('取消收藏 '+COLORS[i].n)}
+   else{D.own.push(i);toast('★ 收藏 '+COLORS[i].n+' · '+COLORS[i].zh)}
+   save();renderColors();counts();
+  };
+  el.querySelector('.sw').onclick=function(){toast(COLORS[i].n+' · '+COLORS[i].d)};
+ });
+}
+/* 双态收藏 */
+var WISH=[
+{n:'The PRO® 6mm Black',d:'那张传说中的黑垫——一生只买一次的那张。'},
+{n:'GRIP 5mm Bindi',d:'有对齐线的粉色垫——下犬式不再迷路。'},
+{n:'eKO® 5mm Sea Foam',d:'天然橡胶的海沫绿——环保主义者的浪漫。'},
+{n:'Travel 1.5mm',d:'塞进行李箱的那卷——带去所有远方。'},
+];
+function renderWish(){
+ $('wish').innerHTML=WISH.map(function(w,i){
+  var st=D.own.indexOf('w'+i)>=0?'own':(D.want.indexOf('w'+i)>=0?'want':'');
+  return '<div class="wc"><div class="tt"><h3>'+w.n+'</h3><p>'+w.d+'</p></div><button class="wb '+st+'">'+(st==='own'?'✓ 拥有':(st==='want'?'♡ 想要':'收藏'))+'</button></div>';
+ }).join('');
+ document.querySelectorAll('.wb').forEach(function(b,i){
+  b.onclick=function(){
+   var cur=D.own.indexOf('w'+i)>=0?'own':(D.want.indexOf('w'+i)>=0?'want':'');
+   var oi=D.own.indexOf('w'+i),wi=D.want.indexOf('w'+i);
+   if(oi>=0){D.own.splice(oi,1);toast('取消')}
+   else if(wi>=0){D.want.splice(wi,1);D.own.push('w'+i);toast('✓ 拥有！'+WISH[i].n);if(D.own.filter(function(x){return typeof x==='string'}).length>=4)toast('✓ 四张全拥有 · 垫子鉴赏家')}
+   else{D.want.push('w'+i);toast('♡ 加入想要清单')}
+   save();renderWish();counts();
+  };
+ });
+}
+/* 日志 */
+function saveDiary(){
+ var w=$('dyWhat').value.trim(),n=$('dyNote').value.trim();
+ if(!w){toast('先写下你的垫子');return}
+ if(!n){toast('它现在的样子是？');return}
+ D.diary.push({w:w,n:n});save();
+ $('dyWhat').value='';$('dyNote').value='';
+ renderDiary();counts();
+ toast('🧘 写好了 · 养垫是一场慢修行');
+}
+function renderDiary(){
+ $('dyList').innerHTML=D.diary.map(function(d){return '<div class="dd"><h4>'+d.w+'</h4><p>'+d.n+'</p></div>'}).join('');
+}
+$('qs').innerHTML=MQUOTES.map(function(q){return '<div class="qc"><div class="q">“'+q.q+'”</div><div class="s">'+q.s+'</div></div>'}).join('');
+renderColors();renderWish();renderDiary();counts();
+</script>
+</body>
+</html>
